@@ -409,6 +409,13 @@ details[open]>*:not(summary){animation:aparece .25s ease}
 .anim-entrada.anim-visto{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
 @media (max-width:1100px){.pie__fila{grid-template-columns:1fr 1fr 1fr}.pie__fila>div:first-child{grid-column:1/-1}}
 @media (max-width:560px){.pestanas{width:100%}.pestanas [role=tab]{flex:1 1 100%;justify-content:space-between}.pie__fila{grid-template-columns:1fr}}
+/* Tienda en el menú: cabe entre 961 y 1240 px sin pasar a hamburguesa */
+@media (min-width:961px) and (max-width:1240px){
+  .menu{gap:.65rem}
+  .menu a{font-size:.86rem}
+}
+.puente-tienda{padding:1.6rem 0 0}
+.puente-tienda .promo{margin:0}
 @media (prefers-reduced-motion:reduce){.franja .estado::before{animation:none}.grupo--pestana,details[open]>*{animation:none!important}}
 
 /* Redes sociales del pie: íconos chicos, monocromos, en la paleta clara */
